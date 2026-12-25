@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7f3" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Thống kê học tập — Admin</title>
+    <script type="module" crossorigin src="/toan-tieng-anh/admin.CpNO_-5W.js"></script>
+    <link rel="modulepreload" crossorigin href="/toan-tieng-anh/modulepreload-polyfill.P2Xu9kJm.js">
+    <link rel="stylesheet" crossorigin href="/toan-tieng-anh/index.CrWAlYcO.css">
+  </head>
+  <body>
+    <main class="admin-shell">
+      <header class="admin-header">
+        <div>
+          <p class="eyebrow">TOÁN TIẾNG ANH · QUẢN TRỊ</p>
+          <h1>Thống kê học tập</h1>
+          <p class="muted">Dữ liệu được tải lại mỗi 5 phút.</p>
+        </div>
+        <button id="refresh" class="button secondary" type="button" disabled>Làm mới</button>
+      </header>
+
+      <form id="login" class="login-panel">
+        <label for="password">Mật khẩu admin</label>
+        <div class="login-controls">
+          <input id="password" type="password" autocomplete="current-password" required />
+          <button class="button primary" type="submit">Xem thống kê</button>
+        </div>
+        <p id="login-help" class="muted">Mật khẩu được xác thực bởi Google Apps Script và không lưu vào trình duyệt.</p>
+      </form>
+
+      <p id="status" class="status" role="status">Nhập mật khẩu admin để tải dữ liệu.</p>
+      <section id="dashboard" hidden>
+        <div id="summary" class="summary-grid"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Học sinh</th>
+                <th>User ID</th>
+                <th>Bài làm</th>
+                <th>Đúng / tổng</th>
+                <th>Độ chính xác</th>
+                <th>Đã học</th>
+                <th>Mốc 4 / 8 / 12</th>
+                <th>Cập nhật gần nhất</th>
+              </tr>
+            </thead>
+            <tbody id="students"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
